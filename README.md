@@ -23,4 +23,4 @@ Available files: `sequoia_moonlight-dark.py`, `sequoia_moonlight-light.py`, `seq
 
 ## Created by
 
-[Micheal Andreuzza](https://github.com/michael-andreuzza)
+By [Micheal Andreuzza](https://michaelandreuzza.com/) at [Lexington Themes](https://lexingtonthemes.com/)
